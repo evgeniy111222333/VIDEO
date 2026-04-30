@@ -1,0 +1,17 @@
+id,label,longitude,latitude,kind,side,importance,note
+gao,Гао,-0.0447,16.2717,city,fama,5,Старт колони 2 жовтня 2023
+kidal,Кідаль,1.4078,18.4411,city,csp,5,Символічна столиця туарегів
+kidal_fort,Кідальський форт,1.4105,18.443,fort,context,5,Старий французький гарнізон
+kidal_minusma,База MINUSMA Кідаль,1.4302,18.4269,base,minusma,5,База ООН до 31 жовтня 2023
+kidal_school,Школа біля бази,1.4247,18.4297,base,civilian,5,Реконструйована точка удару 7 листопада
+anefis,Анефіс,0.364,18.0807,town,fama,5,Опорний пункт за приблизно 110 км до Кідаля
+alkit,Долина Алкіт,1.301,18.257,battlefield,context,5,Реконструйована точка бою
+tessalit,Тессаліт,1.0114,20.1987,town,minusma,3,База MINUSMA на півночі
+aguelhok,Агельхок,0.8567,19.4653,town,csp,3,Напрямок відступу CSP-PSD
+abeibara,Абейбара,1.751,19.117,town,csp,3,Північний напрямок відступу
+ber,Бер,-0.857,16.776,town,context,4,Перші відкриті зіткнення серпня 2023
+bourem,Бурем,-0.349,16.955,town,context,3,Рейди CSP-PSD
+lere,Лере,-4.916,15.716,town,context,3,Рейди CSP-PSD
+dioura,Діура,-5.82,14.0,town,context,3,Рейди CSP-PSD
+bamba,Бамба,-1.396,17.034,town,context,3,Рейди CSP-PSD
+taoussa,Тауса,-0.65,16.31,town,context,3,Рейди CSP-PSD

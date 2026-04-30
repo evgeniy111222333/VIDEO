@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 64" role="img" aria-label="L-39 aircraft glyph">
+  <rect width="96" height="64" rx="4" fill="#111417"/>
+  <path d="M50 10l8 33 20 8-2 5-24-4-19 5-3-5 15-9 2-33h3z" fill="#b7d8ff" fill-opacity=".18" stroke="#b7d8ff" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M58 47l12 10" stroke="#c95432" stroke-width="4" stroke-linecap="round"/>
+</svg>

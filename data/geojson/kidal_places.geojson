@@ -1,0 +1,293 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "gao",
+        "label": "Гао",
+        "kind": "city",
+        "side": "fama",
+        "importance": 5,
+        "note": "Старт колони 2 жовтня 2023"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.0447,
+          16.2717
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "kidal",
+        "label": "Кідаль",
+        "kind": "city",
+        "side": "csp",
+        "importance": 5,
+        "note": "Символічна столиця туарегів"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.4078,
+          18.4411
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "kidal_fort",
+        "label": "Кідальський форт",
+        "kind": "fort",
+        "side": "context",
+        "importance": 5,
+        "note": "Старий французький гарнізон"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.4105,
+          18.443
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "kidal_minusma",
+        "label": "База MINUSMA Кідаль",
+        "kind": "base",
+        "side": "minusma",
+        "importance": 5,
+        "note": "База ООН до 31 жовтня 2023"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.4302,
+          18.4269
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "kidal_school",
+        "label": "Школа біля бази",
+        "kind": "base",
+        "side": "civilian",
+        "importance": 5,
+        "note": "Реконструйована точка удару 7 листопада"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.4247,
+          18.4297
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "anefis",
+        "label": "Анефіс",
+        "kind": "town",
+        "side": "fama",
+        "importance": 5,
+        "note": "Опорний пункт за приблизно 110 км до Кідаля"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.364,
+          18.0807
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "alkit",
+        "label": "Долина Алкіт",
+        "kind": "battlefield",
+        "side": "context",
+        "importance": 5,
+        "note": "Реконструйована точка бою"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.301,
+          18.257
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "tessalit",
+        "label": "Тессаліт",
+        "kind": "town",
+        "side": "minusma",
+        "importance": 3,
+        "note": "База MINUSMA на півночі"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.0114,
+          20.1987
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "aguelhok",
+        "label": "Агельхок",
+        "kind": "town",
+        "side": "csp",
+        "importance": 3,
+        "note": "Напрямок відступу CSP-PSD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.8567,
+          19.4653
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "abeibara",
+        "label": "Абейбара",
+        "kind": "town",
+        "side": "csp",
+        "importance": 3,
+        "note": "Північний напрямок відступу"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.751,
+          19.117
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ber",
+        "label": "Бер",
+        "kind": "town",
+        "side": "context",
+        "importance": 4,
+        "note": "Перші відкриті зіткнення серпня 2023"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.857,
+          16.776
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "bourem",
+        "label": "Бурем",
+        "kind": "town",
+        "side": "context",
+        "importance": 3,
+        "note": "Рейди CSP-PSD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.349,
+          16.955
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "lere",
+        "label": "Лере",
+        "kind": "town",
+        "side": "context",
+        "importance": 3,
+        "note": "Рейди CSP-PSD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.916,
+          15.716
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "dioura",
+        "label": "Діура",
+        "kind": "town",
+        "side": "context",
+        "importance": 3,
+        "note": "Рейди CSP-PSD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.82,
+          14.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "bamba",
+        "label": "Бамба",
+        "kind": "town",
+        "side": "context",
+        "importance": 3,
+        "note": "Рейди CSP-PSD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.396,
+          17.034
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "taoussa",
+        "label": "Тауса",
+        "kind": "town",
+        "side": "context",
+        "importance": 3,
+        "note": "Рейди CSP-PSD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.65,
+          16.31
+        ]
+      }
+    }
+  ]
+}

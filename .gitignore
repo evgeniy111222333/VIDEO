@@ -1,0 +1,11 @@
+node_modules/
+dist/
+renders/frames/
+renders/slice-frames/
+renders/smoke/
+renders/*.mp4
+renders/*.mov
+*.log
+.env
+.env.local
+.DS_Store

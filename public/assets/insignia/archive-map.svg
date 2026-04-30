@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 64" role="img" aria-label="Archive map mark">
+  <rect width="96" height="64" rx="4" fill="#14120d"/>
+  <path d="M14 16l20-5 28 8 20-5v34l-20 5-28-8-20 5V16z" fill="#d5c7a1" fill-opacity=".13" stroke="#d5c7a1" stroke-width="2"/>
+  <path d="M34 11v34M62 19v34M22 28h52M24 40h38" stroke="#d5c7a1" stroke-opacity=".45"/>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 64" role="img" aria-label="MINUSMA neutral mark">
+  <rect width="96" height="64" rx="4" fill="#081521"/>
+  <circle cx="48" cy="32" r="21" fill="none" stroke="#b7d8ff" stroke-width="3"/>
+  <path d="M27 32h42M48 11v42M34 18c8 8 20 8 28 0M34 46c8-8 20-8 28 0" fill="none" stroke="#b7d8ff" stroke-opacity=".78" stroke-width="2"/>
+  <text x="48" y="37" font-family="monospace" font-size="10" fill="#e5f1ff" text-anchor="middle">UN</text>
+</svg>

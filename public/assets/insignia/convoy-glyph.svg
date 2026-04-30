@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 64" role="img" aria-label="Convoy glyph">
+  <rect width="96" height="64" rx="4" fill="#120e08"/>
+  <path d="M18 37h48l12-12v22H18V37z" fill="#d7a96c" fill-opacity=".22" stroke="#d7a96c" stroke-width="3"/>
+  <circle cx="31" cy="49" r="5" fill="#d7a96c"/>
+  <circle cx="65" cy="49" r="5" fill="#d7a96c"/>
+  <path d="M20 23h34M20 15h22" stroke="#d7a96c" stroke-width="3" stroke-linecap="round"/>
+</svg>

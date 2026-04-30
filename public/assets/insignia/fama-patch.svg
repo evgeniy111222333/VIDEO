@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 64" role="img" aria-label="FAMa documentary patch">
+  <rect width="96" height="64" rx="4" fill="#07120d"/>
+  <rect x="10" y="10" width="22" height="44" fill="#2f7d51"/>
+  <rect x="37" y="10" width="22" height="44" fill="#d6b94d"/>
+  <rect x="64" y="10" width="22" height="44" fill="#9c1f2e"/>
+  <path d="M11 55h74M11 9h74" stroke="#e6d3a5" stroke-opacity=".55" stroke-width="2"/>
+</svg>

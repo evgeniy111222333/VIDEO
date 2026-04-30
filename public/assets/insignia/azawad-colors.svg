@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 64" role="img" aria-label="Azawad colors documentary patch">
+  <rect width="96" height="64" rx="4" fill="#06131a"/>
+  <path d="M10 10h76v14H10z" fill="#2f8fd6"/>
+  <path d="M10 25h76v14H10z" fill="#2f7d51"/>
+  <path d="M10 40h76v14H10z" fill="#141414"/>
+  <path d="M10 10l31 22-31 22z" fill="#d6b94d"/>
+  <circle cx="22" cy="32" r="6" fill="none" stroke="#9c1f2e" stroke-width="3"/>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 64" role="img" aria-label="Wagner abstract documentary patch">
+  <rect width="96" height="64" rx="4" fill="#11080a"/>
+  <path d="M18 50L48 12l30 38H18z" fill="none" stroke="#9c1f2e" stroke-width="4"/>
+  <path d="M31 42h34M39 32h18" stroke="#e1d0b6" stroke-opacity=".75" stroke-width="3"/>
+  <circle cx="48" cy="31" r="5" fill="#9c1f2e"/>
+</svg>
